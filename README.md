@@ -1,6 +1,16 @@
 Loti Luxe Nails Studio Website
 
-A luxury editorial single-page website designed for Loti Luxe Nails, a private nail artistry studio. Built with a warm, modern aesthetic, it allows clients to browse curated treatments in Botswana Pula (BWP), filter the lookbook portfolio, and submit booking requests directly via WhatsApp.
+A luxury editorial single-page website designed for Loti Luxe Nails, a private nail artistry studio owned by Motswana entrepreneur Lotsebeng Boikanyo and based in Gaborone, Botswana. Built with a warm, modern aesthetic, it allows clients to browse curated treatments in Botswana Pula (BWP), filter the lookbook portfolio, and submit booking requests directly via WhatsApp.
+
+Business Information
+
+Business Name: Loti Luxe Nails
+
+Owner: Lotsebeng Boikanyo
+
+Location: Gaborone, Botswana
+
+Contact / WhatsApp: +267 75782249
 
 ✨ Features
 
@@ -48,7 +58,7 @@ All content and settings live inside index.html and can be updated directly:
 
 1. Update Your WhatsApp Number
 
-Search for 26771000000 in index.html and replace it with your real WhatsApp number (including country code, no + or spaces). This appears in two places:
+Search for 26771000000 in index.html and replace it with Lotsebeng's WhatsApp number (26775782249 — no + or spaces). This appears in two places:
 
 The footer WhatsApp link.
 
@@ -70,7 +80,7 @@ Replace the image URLs inside the GALLERY array in the <script> section with you
 
 4. Update Studio Hours, Location & Socials
 
-Edit the Footer section (<footer>) in index.html to change your opening hours, location pin note, and Instagram handle (@lotiluxenails).
+Edit the Footer section (<footer>) in index.html to change your opening hours, Gaborone location pin note, and Instagram handle (@lotiluxenails).
 
 🌐 Free Deployment Options
 
@@ -84,4 +94,4 @@ Vercel: Import your GitHub repository or deploy via the Vercel CLI.
 
 📄 License
 
-© 2026 Loti Luxe Nails. All rights reserved.
+© 2026 Loti Luxe Nails. Owned by Lotsebeng Boikanyo. All rights reserved.
